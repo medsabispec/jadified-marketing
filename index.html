@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#171715">
+  <title>Jadified Marketing | Digital Growth, Thoughtfully Done</title>
+  <meta name="description" content="Jadified Marketing helps businesses in Morocco and internationally grow their visibility, attract customers and build stronger digital experiences.">
+  <meta property="og:title" content="Jadified Marketing">
+  <meta property="og:description" content="Digital marketing, local visibility and smart business growth.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg:#171715; --bg2:#20201d; --panel:#24231f; --gold:#b89135;
+      --gold2:#d7b96d; --cream:#f3f0e9; --muted:#b9b5aa;
+      --line:rgba(215,185,109,.22); --max:1160px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--cream);font-family:"DM Sans",sans-serif;line-height:1.65}
+    a{color:inherit;text-decoration:none}
+    button{font:inherit}
+    .wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
+    .topline{height:3px;background:linear-gradient(90deg,#71520c,var(--gold2),#71520c)}
+    header{position:sticky;top:0;z-index:20;background:rgba(23,23,21,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    .nav{height:82px;display:flex;align-items:center;justify-content:space-between;gap:25px}
+    .brand{display:flex;align-items:center;gap:13px;min-width:0}
+    .brand img{width:54px;height:54px;object-fit:contain;border-radius:8px}
+    .brand span{font-family:Manrope,sans-serif;font-size:15px;letter-spacing:.13em;font-weight:800;white-space:nowrap}
+    .brand b{color:var(--gold2)}
+    .navlinks{display:flex;align-items:center;gap:27px;color:#ddd8cb;font-size:13px}
+    .navlinks a:hover{color:var(--gold2)}
+    .navright{display:flex;align-items:center;gap:12px}
+    .lang{border:1px solid var(--line);background:transparent;color:var(--cream);padding:9px 12px;border-radius:99px;cursor:pointer;font-size:12px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 20px;border-radius:4px;background:var(--gold2);color:#171511;font-weight:700;font-size:13px;border:1px solid var(--gold2);transition:.2s}
+    .btn:hover{background:#e7ce8b;transform:translateY(-2px)}
+    .btn.outline{background:transparent;color:var(--gold2)}
+    .btn.outline:hover{background:rgba(215,185,109,.1)}
+    .menu{display:none;background:none;border:1px solid var(--line);color:var(--cream);padding:8px 11px;border-radius:4px}
+    .hero{position:relative;overflow:hidden;padding:112px 0 100px;background:radial-gradient(ellipse at 78% 38%,rgba(184,145,53,.12),transparent 36%),linear-gradient(135deg,#171715 35%,#211f19)}
+    .hero:after{content:"";position:absolute;width:430px;height:430px;border:1px solid rgba(215,185,109,.12);border-radius:50%;right:-160px;top:40px;box-shadow:0 0 0 45px rgba(215,185,109,.025),0 0 0 90px rgba(215,185,109,.02);pointer-events:none}
+    .eyebrow{color:var(--gold2);font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:700;display:flex;align-items:center;gap:12px}
+    .eyebrow:before{content:"";width:28px;height:1px;background:var(--gold2)}
+    h1,h2,h3{font-family:Manrope,sans-serif;line-height:1.16;margin:0}
+    h1{font-size:clamp(42px,6.2vw,76px);max-width:850px;letter-spacing:-.055em;margin:23px 0}
+    h1 em{font-style:normal;color:var(--gold2)}
+    .hero-copy{max-width:620px;color:var(--muted);font-size:17px}
+    .hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:32px}
+    .hero-note{margin-top:42px;color:#928d81;font-size:12px;letter-spacing:.04em}
+    .section{padding:92px 0}
+    .section.alt{background:var(--bg2)}
+    .section-head{max-width:680px;margin-bottom:42px}
+    .section-head h2{font-size:clamp(30px,4vw,46px);letter-spacing:-.04em;margin:14px 0}
+    .section-head p{color:var(--muted);margin:0}
+    .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}
+    .service{padding:26px 22px;background:linear-gradient(145deg,#272620,#201f1b);border:1px solid var(--line);min-height:225px;transition:.25s}
+    .service:hover{transform:translateY(-5px);border-color:rgba(215,185,109,.6)}
+    .icon{width:42px;height:42px;border:1px solid var(--line);display:grid;place-items:center;color:var(--gold2);font-size:18px;margin-bottom:23px}
+    .service h3{font-size:18px;margin-bottom:10px}
+    .service p{font-size:13px;color:var(--muted);margin:0}
+    .split{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+    .statement{font-size:clamp(30px,4vw,47px);letter-spacing:-.04em}
+    .statement span{color:var(--gold2)}
+    .about-copy{color:var(--muted);font-size:15px}
+    .ticks{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:25px}
+    .tick{font-size:13px;color:#ded9ce;display:flex;gap:10px;align-items:flex-start}
+    .tick:before{content:"✓";color:var(--gold2);font-weight:800}
+    .portfolio{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .work{border:1px solid var(--line);background:#201f1b;overflow:hidden}
+    .work-art{height:175px;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;background:radial-gradient(circle at 50% 50%,rgba(184,145,53,.2),transparent 55%),linear-gradient(135deg,#29271f,#171715);color:var(--gold2);font-family:Manrope,sans-serif;font-size:22px;font-weight:800;letter-spacing:.08em}
+    .work-info{padding:20px}
+    .work-info small{color:var(--gold2);text-transform:uppercase;letter-spacing:.15em;font-size:10px}
+    .work-info h3{font-size:17px;margin:8px 0}
+    .work-info p{font-size:13px;color:var(--muted);margin:0}
+    .portfolio-note{color:#918b7f;font-size:11px;margin-top:17px}
+    .pricing{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .price-card{padding:28px;border:1px solid var(--line);background:#211f1a}
+    .price-card.featured{border-color:var(--gold2);background:linear-gradient(145deg,#2c281d,#201f1b)}
+    .price-card .tag{font-size:10px;letter-spacing:.15em;color:var(--gold2);text-transform:uppercase}
+    .price-card h3{font-size:23px;margin:13px 0}
+    .price-card .price{font-family:Manrope,sans-serif;color:var(--gold2);font-size:20px;font-weight:800;margin-bottom:17px}
+    .price-card p,.price-card li{color:var(--muted);font-size:13px}
+    .price-card ul{padding-left:18px;min-height:105px}
+    .booking{padding:46px;background:linear-gradient(120deg,#29251a,#1e1d19);border:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:25px}
+    .booking h2{font-size:clamp(27px,3.4vw,40px);max-width:600px;margin:12px 0}
+    .booking p{color:var(--muted);margin:0}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px}
+    .contact-grid h2{font-size:38px;margin:13px 0}
+    .contact-grid p{color:var(--muted)}
+    .contact-links{display:flex;flex-direction:column;gap:12px;margin-top:24px}
+    .contact-link{padding:15px;border:1px solid var(--line);color:var(--cream);font-size:13px}
+    .contact-link span{color:var(--gold2);margin-right:10px}
+    footer{padding:27px 0;border-top:1px solid var(--line);color:#928d81;font-size:12px}
+    .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    .wa-float{position:fixed;right:22px;bottom:22px;z-index:30;background:#d7b96d;color:#171511;padding:13px 17px;border-radius:99px;font-weight:800;font-size:12px;box-shadow:0 8px 30px #0008}
+    @media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}.navlinks{gap:14px}.split{gap:35px}}
+    @media(max-width:700px){
+      .wrap{width:min(100% - 32px,var(--max))}.nav{height:72px}.brand img{width:45px;height:45px}.brand span{font-size:12px}
+      .menu{display:block}.navlinks{display:none;position:absolute;top:72px;left:0;right:0;background:#1c1b18;padding:20px 24px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}
+      .navlinks.open{display:flex}.navright .nav-cta{display:none}.hero{padding:83px 0 75px}.hero-copy{font-size:15px}
+      .section{padding:70px 0}.grid{grid-template-columns:1fr 1fr}.split,.contact-grid{grid-template-columns:1fr;gap:28px}
+      .portfolio{grid-template-columns:1fr}.work-art{height:145px}.pricing{grid-template-columns:1fr}.booking{padding:28px;display:block}.booking .btn{margin-top:22px}
+      .ticks{grid-template-columns:1fr}.wa-float{right:13px;bottom:13px}
+    }
+    @media(max-width:420px){.grid{grid-template-columns:1fr}.brand span{letter-spacing:.07em}.hero-actions .btn{width:100%}}
+  </style>
+</head>
+<body>
+<div class="topline"></div>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#home" aria-label="Jadified Marketing home">
+      <img src="assets/JM.webp" alt="Jadified Marketing JM logo">
+      <span>JADIFIED <b>MARKETING</b></span>
+    </a>
+    <nav class="navlinks" id="navlinks">
+      <a href="#services" data-en="Services" data-fr="Services">Services</a>
+      <a href="#about" data-en="About" data-fr="À propos">About</a>
+      <a href="#portfolio" data-en="Portfolio" data-fr="Portfolio">Portfolio</a>
+      <a href="#pricing" data-en="Packages" data-fr="Offres">Packages</a>
+      <a href="#contact" data-en="Contact" data-fr="Contact">Contact</a>
+    </nav>
+    <div class="navright">
+      <button class="lang" id="langToggle" type="button" aria-label="Switch language">FR</button>
+      <a class="btn nav-cta" href="#booking" data-en="Free consultation" data-fr="Consultation gratuite">Free consultation</a>
+      <button class="menu" id="menuBtn" type="button" aria-label="Open menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="wrap">
+      <div class="eyebrow" data-en="Digital strategy • Creative execution • Measurable growth" data-fr="Stratégie digitale • Créativité • Croissance mesurable">Digital strategy • Creative execution • Measurable growth</div>
+      <h1 data-en="Make your brand <em>impossible to overlook.</em>" data-fr="Rendez votre marque <em>incontournable.</em>">Make your brand <em>impossible to overlook.</em></h1>
+      <p class="hero-copy" data-en="Jadified Marketing helps ambitious businesses in Morocco and around the world build a stronger online presence, connect with the right audience and turn attention into opportunity." data-fr="Jadified Marketing accompagne les entreprises ambitieuses au Maroc et à l’international pour renforcer leur présence en ligne, toucher la bonne audience et transformer leur visibilité en opportunités.">Jadified Marketing helps ambitious businesses in Morocco and around the world build a stronger online presence, connect with the right audience and turn attention into opportunity.</p>
+      <div class="hero-actions">
+        <a class="btn" href="#booking" data-en="Book a free consultation ↗" data-fr="Réserver une consultation ↗">Book a free consultation ↗</a>
+        <a class="btn outline" href="#services" data-en="Explore our services" data-fr="Découvrir nos services">Explore our services</a>
+      </div>
+      <div class="hero-note" data-en="FOR LOCAL BUSINESSES • GROWING BRANDS • INTERNATIONAL CLIENTS" data-fr="ENTREPRISES LOCALES • MARQUES EN CROISSANCE • CLIENTS INTERNATIONAUX">FOR LOCAL BUSINESSES • GROWING BRANDS • INTERNATIONAL CLIENTS</div>
+    </div>
+  </section>
+
+  <section class="section" id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow" data-en="What we do" data-fr="Nos expertises">What we do</div>
+        <h2 data-en="Digital solutions built around your goals." data-fr="Des solutions digitales pensées autour de vos objectifs.">Digital solutions built around your goals.</h2>
+        <p data-en="From being discovered online to converting more enquiries, we bring the essential pieces of your digital presence together." data-fr="De votre visibilité en ligne à la conversion de vos demandes, nous réunissons les éléments essentiels de votre présence digitale.">From being discovered online to converting more enquiries, we bring the essential pieces of your digital presence together.</p>
+      </div>
+      <div class="grid">
+        <article class="service"><div class="icon">⌖</div><h3 data-en="Google Business Profile" data-fr="Google Business Profile">Google Business Profile</h3><p data-en="Profile setup and optimization, local visibility improvements, review strategy and customer contact options." data-fr="Création et optimisation de votre fiche, visibilité locale, stratégie d’avis et moyens de contact client.">Profile setup and optimization, local visibility improvements, review strategy and customer contact options.</p></article>
+        <article class="service"><div class="icon">✳</div><h3 data-en="Social Media Management" data-fr="Gestion des réseaux sociaux">Social Media Management</h3><p data-en="Content planning, creative posts and consistent brand communication across the platforms that matter." data-fr="Planification éditoriale, créations visuelles et communication cohérente sur les plateformes adaptées.">Content planning, creative posts and consistent brand communication across the platforms that matter.</p></article>
+        <article class="service"><div class="icon">↗</div><h3 data-en="Digital Advertising" data-fr="Publicité digitale">Digital Advertising</h3><p data-en="Campaign planning and management focused on reaching relevant audiences and generating enquiries." data-fr="Planification et gestion de campagnes pour toucher les bonnes audiences et générer des demandes.">Campaign planning and management focused on reaching relevant audiences and generating enquiries.</p></article>
+        <article class="service"><div class="icon">⌘</div><h3 data-en="Websites & Automation" data-fr="Sites web & automatisation">Websites & Automation</h3><p data-en="Conversion-focused landing pages, WhatsApp contact flows, booking journeys and practical automations." data-fr="Landing pages orientées conversion, parcours WhatsApp, prise de rendez-vous et automatisations utiles.">Conversion-focused landing pages, WhatsApp contact flows, booking journeys and practical automations.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="about">
+    <div class="wrap split">
+      <div>
+        <div class="eyebrow" data-en="The Jadified approach" data-fr="L’approche Jadified">The Jadified approach</div>
+        <h2 class="statement" data-en="Good marketing is more than <span>looking good.</span>" data-fr="Un bon marketing ne consiste pas seulement à <span>être visible.</span>">Good marketing is more than <span>looking good.</span></h2>
+      </div>
+      <div>
+        <p class="about-copy" data-en="It should make it easier for the right people to discover your business, understand what makes you different and take the next step. We combine clear strategy, thoughtful creative work and practical digital tools to help make that happen." data-fr="Il doit permettre aux bonnes personnes de découvrir votre entreprise, de comprendre votre valeur et de passer à l’action. Nous associons stratégie claire, créativité réfléchie et outils digitaux pratiques pour y parvenir.">It should make it easier for the right people to discover your business, understand what makes you different and take the next step. We combine clear strategy, thoughtful creative work and practical digital tools to help make that happen.</p>
+        <div class="ticks">
+          <div class="tick" data-en="Solutions tailored to your business" data-fr="Solutions adaptées à votre activité">Solutions tailored to your business</div>
+          <div class="tick" data-en="Clear communication and reporting" data-fr="Communication et suivi clairs">Clear communication and reporting</div>
+          <div class="tick" data-en="Local and international perspective" data-fr="Vision locale et internationale">Local and international perspective</div>
+          <div class="tick" data-en="Practical, growth-focused execution" data-fr="Actions concrètes axées sur la croissance">Practical, growth-focused execution</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="portfolio">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow" data-en="Selected work" data-fr="Exemples de réalisations">Selected work</div>
+        <h2 data-en="A thoughtful digital presence, at every touchpoint." data-fr="Une présence digitale cohérente, à chaque étape.">A thoughtful digital presence, at every touchpoint.</h2>
+        <p data-en="A snapshot of the types of projects Jadified Marketing can help bring to life." data-fr="Un aperçu des types de projets que Jadified Marketing peut vous aider à développer.">A snapshot of the types of projects Jadified Marketing can help bring to life.</p>
+      </div>
+      <div class="portfolio">
+        <article class="work"><div class="work-art">LOCAL VISIBILITY</div><div class="work-info"><small data-en="Local SEO" data-fr="Référencement local">Local SEO</small><h3 data-en="Google Business Profile" data-fr="Google Business Profile">Google Business Profile</h3><p data-en="Business profile optimization, service presentation and local discovery improvements." data-fr="Optimisation de fiche, présentation des services et amélioration de la visibilité locale.">Business profile optimization, service presentation and local discovery improvements.</p></div></article>
+        <article class="work"><div class="work-art">SOCIAL PRESENCE</div><div class="work-info"><small data-en="Content & social" data-fr="Contenu & réseaux sociaux">Content & social</small><h3 data-en="Social media identity" data-fr="Identité sur les réseaux sociaux">Social media identity</h3><p data-en="Branded content direction and a consistent visual language for social channels." data-fr="Direction de contenu et univers visuel cohérent pour les réseaux sociaux.">Branded content direction and a consistent visual language for social channels.</p></div></article>
+        <article class="work"><div class="work-art">SMART JOURNEYS</div><div class="work-info"><small data-en="Web & automation" data-fr="Web & automatisation">Web & automation</small><h3 data-en="Landing pages & booking" data-fr="Landing pages & réservation">Landing pages & booking</h3><p data-en="Simple customer journeys connecting landing pages, enquiries and appointment requests." data-fr="Parcours client simples reliant pages web, demandes d’information et rendez-vous.">Simple customer journeys connecting landing pages, enquiries and appointment requests.</p></div></article>
+      </div>
+      <p class="portfolio-note" data-en="Portfolio preview: replace these illustrative project categories with your own approved screenshots, client work and case studies before publishing." data-fr="Aperçu du portfolio : remplacez ces exemples par vos propres captures, réalisations autorisées et études de cas avant publication.">Portfolio preview: replace these illustrative project categories with your own approved screenshots, client work and case studies before publishing.</p>
+    </div>
+  </section>
+
+  <section class="section alt" id="pricing">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow" data-en="Ways to work together" data-fr="Nos formules">Ways to work together</div>
+        <h2 data-en="The right support for your next stage." data-fr="L’accompagnement adapté à votre prochaine étape.">The right support for your next stage.</h2>
+        <p data-en="Every business has different priorities. Start with a conversation and we’ll shape the scope around your goals." data-fr="Chaque entreprise a ses priorités. Commençons par un échange pour définir un accompagnement adapté à vos objectifs.">Every business has different priorities. Start with a conversation and we’ll shape the scope around your goals.</p>
+      </div>
+      <div class="pricing">
+        <article class="price-card"><div class="tag" data-en="Start strong" data-fr="Bien démarrer">Start strong</div><h3 data-en="Essentials" data-fr="Essentiel">Essentials</h3><div class="price" data-en="Custom quote" data-fr="Sur devis">Custom quote</div><p data-en="Build a solid and professional online foundation." data-fr="Construire une présence en ligne solide et professionnelle.">Build a solid and professional online foundation.</p><ul><li data-en="Google Business Profile setup / optimization" data-fr="Création / optimisation Google Business Profile">Google Business Profile setup / optimization</li><li data-en="Social profile setup" data-fr="Mise en place des profils sociaux">Social profile setup</li><li data-en="Core brand recommendations" data-fr="Recommandations de base pour la marque">Core brand recommendations</li></ul><a class="btn outline" href="#booking" data-en="Discuss this package" data-fr="Parler de cette formule">Discuss this package</a></article>
+        <article class="price-card featured"><div class="tag" data-en="Build momentum" data-fr="Accélérer">Build momentum</div><h3 data-en="Growth" data-fr="Croissance">Growth</h3><div class="price" data-en="Custom quote" data-fr="Sur devis">Custom quote</div><p data-en="Stay visible, consistent and connected with potential customers." data-fr="Rester visible, cohérent et proche de vos clients potentiels.">Stay visible, consistent and connected with potential customers.</p><ul><li data-en="Social media content and management" data-fr="Création de contenu et gestion des réseaux">Social media content and management</li><li data-en="Local visibility support" data-fr="Accompagnement de la visibilité locale">Local visibility support</li><li data-en="Monthly performance review" data-fr="Bilan mensuel des performances">Monthly performance review</li></ul><a class="btn" href="#booking" data-en="Discuss this package" data-fr="Parler de cette formule">Discuss this package</a></article>
+        <article class="price-card"><div class="tag" data-en="Scale smarter" data-fr="Développer autrement">Scale smarter</div><h3 data-en="Digital Plus" data-fr="Digital Plus">Digital Plus</h3><div class="price" data-en="Custom quote" data-fr="Sur devis">Custom quote</div><p data-en="Bring your website, campaigns and customer journey together." data-fr="Relier votre site, vos campagnes et votre parcours client.">Bring your website, campaigns and customer journey together.</p><ul><li data-en="Landing page or website support" data-fr="Création ou accompagnement web">Landing page or website support</li><li data-en="Advertising campaign support" data-fr="Accompagnement des campagnes publicitaires">Advertising campaign support</li><li data-en="WhatsApp and booking automation options" data-fr="Options WhatsApp et automatisation des réservations">WhatsApp and booking automation options</li></ul><a class="btn outline" href="#booking" data-en="Discuss this package" data-fr="Parler de cette formule">Discuss this package</a></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="booking">
+    <div class="wrap">
+      <div class="booking">
+        <div><div class="eyebrow" data-en="Your next step" data-fr="Votre prochaine étape">Your next step</div><h2 data-en="Let's talk about what growth could look like for your business." data-fr="Échangeons sur les possibilités de croissance de votre entreprise.">Let's talk about what growth could look like for your business.</h2><p data-en="Book a free introductory consultation. No pressure, just a focused conversation about your goals." data-fr="Réservez un premier échange gratuit. Sans engagement, simplement une conversation autour de vos objectifs.">Book a free introductory consultation. No pressure, just a focused conversation about your goals.</p></div>
+        <a class="btn" href="https://wa.me/212XXXXXXXXX?text=Hello%20Jadified%20Marketing%2C%20I%27d%20like%20to%20book%20a%20free%20consultation." target="_blank" rel="noopener" data-en="Request a consultation ↗" data-fr="Demander une consultation ↗">Request a consultation ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="contact">
+    <div class="wrap contact-grid">
+      <div><div class="eyebrow" data-en="Get in touch" data-fr="Contactez-nous">Get in touch</div><h2 data-en="Have a project in mind?" data-fr="Un projet en tête ?">Have a project in mind?</h2><p data-en="Tell us where you want to go. We’ll help you identify a practical next step for your digital presence." data-fr="Parlez-nous de vos ambitions. Nous vous aiderons à définir la prochaine étape pour votre présence digitale.">Tell us where you want to go. We’ll help you identify a practical next step for your digital presence.</p></div>
+      <div class="contact-links">
+        <a class="contact-link" href="https://wa.me/212XXXXXXXXX" target="_blank" rel="noopener"><span>↗</span> WhatsApp — +212 XX XX XX XX XX</a>
+        <a class="contact-link" href="mailto:YOUR-EMAIL@example.com"><span>✉</span> YOUR-EMAIL@example.com</a>
+        <div class="contact-link"><span>◎</span> Morocco • Working with clients internationally</div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> Jadified Marketing. <span data-en="All rights reserved." data-fr="Tous droits réservés.">All rights reserved.</span></span><span data-en="Digital strategy with intention." data-fr="La stratégie digitale avec intention.">Digital strategy with intention.</span></div></footer>
+<a class="wa-float" href="https://wa.me/212XXXXXXXXX?text=Hello%20Jadified%20Marketing" target="_blank" rel="noopener">WhatsApp ↗</a>
+
+<script>
+  const toggle = document.getElementById('langToggle');
+  let language = 'en';
+  function setLanguage(lang) {
+    language = lang;
+    document.documentElement.lang = lang;
+    document.querySelectorAll('[data-en]').forEach(el => {
+      const value = el.getAttribute('data-' + lang);
+      if (value !== null) el.innerHTML = value;
+    });
+    toggle.textContent = lang === 'en' ? 'FR' : 'EN';
+  }
+  toggle.addEventListener('click', () => setLanguage(language === 'en' ? 'fr' : 'en'));
+  document.getElementById('menuBtn').addEventListener('click', () => {
+    document.getElementById('navlinks').classList.toggle('open');
+  });
+  document.querySelectorAll('.navlinks a').forEach(link => link.addEventListener('click', () => {
+    document.getElementById('navlinks').classList.remove('open');
+  }));
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
